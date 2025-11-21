@@ -1,0 +1,15 @@
+Class
+Class adalah blueprint yang berisi:
+-atribut (variabel)
+-method(fungsi)
+-constructor
+Class belum menjadi objek sampai dilakukan instansiasi//pembuatan objek pada java dari dari class
+
+Object
+Object dibuat dengan perintah:
+Nama_Class nama_Objek = new Nama_Class();
+
+Program akan membaca class Mahasiswa
+new Mahasiswa(...) akan memanggil constructor
+Variabel mhs1 dan mhs2 menjadi object
+Object dapat menjalankan method seperti tampilkanData()
